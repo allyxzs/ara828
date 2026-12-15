@@ -1,0 +1,9 @@
+Exposição de demonstração do ARA 828 (a mesma de `./bin/ara828 demo`)
+
+  ./bin/ara828 gerar --sistema fluxo    --semente 828 --paleta oceano     --saida correnteza.svg
+  ./bin/ara828 gerar --sistema lsystem  --semente 42  --paleta floresta   --saida samambaia.svg
+  ./bin/ara828 gerar --sistema automato --semente 30  --paleta tinta      --saida regra-trinta.svg
+  ./bin/ara828 gerar --sistema voronoi  --semente 7   --paleta por-do-sol --saida territorios.svg
+
+Mesma semente, mesma obra — byte a byte. Troque a semente para uma
+peça nova; semente ímpar no autômato vira a Regra 110.
