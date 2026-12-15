@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <!-- moldura dourada -->
+  <rect x="18" y="18" width="204" height="168" fill="#8a6a2f"/>
+  <rect x="26" y="26" width="188" height="152" fill="#c9a24e"/>
+  <rect x="34" y="34" width="172" height="136" fill="#0b2239"/>
+  <!-- campo de fluxo dentro da moldura -->
+  <g fill="none" stroke-linecap="round" stroke-width="3" opacity="0.85">
+    <path d="M40 60 Q90 30 130 58 T202 52" stroke="#7fd1e8"/>
+    <path d="M40 84 Q96 56 138 84 T202 78" stroke="#3fa7c4"/>
+    <path d="M40 108 Q92 84 134 108 T202 104" stroke="#e8f6f9"/>
+    <path d="M40 132 Q98 108 140 132 T202 128" stroke="#f2c14e"/>
+    <path d="M40 152 Q90 132 132 150 T202 148" stroke="#2e7d9b"/>
+  </g>
+  <!-- plaqueta de museu -->
+  <rect x="86" y="196" width="68" height="22" fill="#fbf8ef" stroke="#b8a888"/>
+  <line x1="96" y1="204" x2="144" y2="204" stroke="#8a6a2f" stroke-width="3"/>
+  <line x1="104" y1="212" x2="136" y2="212" stroke="#b8a888" stroke-width="3"/>
+  <!-- banco da galeria -->
+  <rect x="66" y="226" width="108" height="7" rx="2" fill="#a8733a"/>
+</svg>
